@@ -23,6 +23,10 @@ programs.end4.enable = true;
 
 Both modules are needed: the NixOS one sets up the Hyprland session, services, fonts and packages; the Home Manager one installs QuickShell, clones the dotfiles and links them into `~/.config`.
 
+## Known problems
+- [ ] Screen lock fails
+- [ ] Sleep fails (Might be a skill issue on my end tho)
+
 ## Options
 
 ### NixOS: `programs.end4`
