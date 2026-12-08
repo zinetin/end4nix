@@ -1,5 +1,7 @@
 # end4-nix
 
+This repository is the result of giving Claude the .nix files in [this repo by musabase](https://github.com/musabase/end4-hyprland-nixos) and about a 20 minute conversation with Claude. Please don't expect much. I am decently familiar with nix and will hopefully (likely with the help of AI) keep this repo bug-free and up to date.
+
 [End-4's illogical-impulse](https://github.com/end-4/dots-hyprland) Hyprland dotfiles as a NixOS module and a Home Manager module.
 Based on [musabase/end4-hyprland-nixos](https://github.com/musabase/end4-hyprland-nixos).
 
