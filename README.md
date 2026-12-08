@@ -25,9 +25,13 @@ programs.end4.enable = true;
 
 Both modules are needed: the NixOS one sets up the Hyprland session, services, fonts and packages; the Home Manager one installs QuickShell, clones the dotfiles and links them into `~/.config`.
 
-## Known problems
-- [ ] Screen lock fails
-- [ ] Sleep fails (Might be a skill issue on my end tho)
+## TODOs
+- [ ] Screen lock fails - needs fixing
+- [ ] Sleep fails (Might be a skill issue on my end tho) - needs fixing
+- [ ] Colours in kitty are broken (might be an issue with me using catpucchin) - needs fixing
+- [ ] Reformat the README to make it seem actually nice to read, and not super ai-coded nonsense
+- [ ] maybe at some point make this work on home-manager on non nixos systems - ai says this probably won't work very well.
+- [ ] maybe at some point repack all of end4 into nix (see the current issue on end4 about this)
 
 ## Options
 
